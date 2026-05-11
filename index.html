@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>番茄钟</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1 class="title">🍅 番茄钟</h1>
+
+      <div class="timer-ring-container">
+        <svg class="timer-ring" viewBox="0 0 200 200">
+          <circle class="ring-bg" cx="100" cy="100" r="90" />
+          <circle class="ring-progress" cx="100" cy="100" r="90" />
+        </svg>
+        <div class="timer-display">
+          <span class="time-text" id="timeDisplay">25:00</span>
+          <span class="mode-text" id="modeDisplay">专注</span>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button class="btn btn-primary" id="btnStart">开始</button>
+        <button class="btn btn-secondary" id="btnReset">重置</button>
+      </div>
+
+      <div class="settings-toggle" id="settingsToggle">
+        <span>设置</span>
+        <span class="arrow">▾</span>
+      </div>
+
+      <div class="settings-panel" id="settingsPanel">
+        <div class="setting-row">
+          <label for="workDuration">专注时长（分钟）</label>
+          <input type="number" id="workDuration" min="1" max="120" value="25">
+        </div>
+        <div class="setting-row">
+          <label for="breakDuration">休息时长（分钟）</label>
+          <input type="number" id="breakDuration" min="1" max="60" value="5">
+        </div>
+        <button class="btn btn-small btn-secondary" id="btnApply">应用</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
